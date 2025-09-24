@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontrol Relay ESP32</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" />
+</head>
+<body class="bg-gray-100 flex flex-col items-center justify-center min-h-screen">
+  <div class="bg-white shadow-lg rounded-xl p-6 w-full max-w-md">
+    <h1 class="text-2xl font-bold mb-4 text-center">Kontrol Relay ESP32</h1>
+    <p class="text-sm text-gray-500 mb-6 text-center">
+      Hubungkan ke ThingSpeak untuk kontrol 4 relay
+    </p>
+
+    <div id="relay-controls" class="grid grid-cols-2 gap-4">
+      <button onclick="updateRelay(1, 1)" class="btn">Relay 1 ON</button>
+      <button onclick="updateRelay(1, 0)" class="btn">Relay 1 OFF</button>
+
+      <button onclick="updateRelay(2, 1)" class="btn">Relay 2 ON</button>
+      <button onclick="updateRelay(2, 0)" class="btn">Relay 2 OFF</button>
+
+      <button onclick="updateRelay(3, 1)" class="btn">Relay 3 ON</button>
+      <button onclick="updateRelay(3, 0)" class="btn">Relay 3 OFF</button>
+
+      <button onclick="updateRelay(4, 1)" class="btn">Relay 4 ON</button>
+      <button onclick="updateRelay(4, 0)" class="btn">Relay 4 OFF</button>
+    </div>
+
+    <div id="status" class="mt-6 text-center text-sm text-gray-600"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
